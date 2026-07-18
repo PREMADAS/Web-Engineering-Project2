@@ -1,0 +1,203 @@
+.choice-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+
+    color: black;
+    font-size: 20px;
+
+    transition: 0.3s;
+}
+
+@media (min-width: 640px) {
+    .choice-btn {
+        font-size: 24px;
+        gap: 8px;
+    }
+}
+
+@media (min-width: 768px) {
+    .choice-btn {
+        font-size: 28px;
+        gap: 10px;
+    }
+}
+
+
+
+
+
+
+.choice-btn:hover {
+    transform: scale(1.1);
+    color: #7e22ce;
+}
+
+.shake-left {
+    animation: shakeLeft 0.8s ease infinite;
+}
+
+.shake-right {
+    animation: shakeRight 0.8s ease infinite;
+}
+
+@keyframes shakeLeft {
+
+    0% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(-20deg);
+    }
+
+    50% {
+        transform: rotate(0deg);
+    }
+
+    75% {
+        transform: rotate(-20deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+@keyframes shakeRight {
+
+    0% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(20deg);
+    }
+
+    50% {
+        transform: rotate(0deg);
+    }
+
+    75% {
+        transform: rotate(20deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+.app-bg {
+    background: linear-gradient(135deg, #6d28d9, #a21caf, #db2777, #f97316, #38bdf8);
+    background-size: 300% 300%;
+    animation: gradientShift 14s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* ===== Floating background bubbles ===== */
+.bg-shape {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(1px);
+    opacity: 0.8;
+    box-shadow: 0 0 18px currentColor;
+    pointer-events: none;
+    animation: floaty 7s ease-in-out infinite;
+    z-index: 0;
+}
+
+.bg-shape.s1 {
+    width: 70px;
+    height: 70px;
+    background: #a855f7;
+    color: #a855f7;
+    top: 8%;
+    left: 6%;
+    animation-delay: 0s;
+}
+
+.bg-shape.s2 {
+    width: 40px;
+    height: 40px;
+    background: #10b981;
+    color: #10b981;
+    top: 75%;
+    left: 10%;
+    animation-delay: 1.5s;
+}
+
+.bg-shape.s3 {
+    width: 55px;
+    height: 55px;
+    background: #f43f5e;
+    color: #f43f5e;
+    top: 15%;
+    right: 8%;
+    animation-delay: 0.8s;
+}
+
+.bg-shape.s4 {
+    width: 30px;
+    height: 30px;
+    background: #fbbf24;
+    color: #fbbf24;
+    top: 80%;
+    right: 12%;
+    animation-delay: 2.2s;
+}
+
+.bg-shape.s5 {
+    width: 25px;
+    height: 25px;
+    background: #38bdf8;
+    color: #38bdf8;
+    top: 35%;
+    left: 3%;
+    animation-delay: 1s;
+}
+
+.bg-shape.s6 {
+    width: 60px;
+    height: 60px;
+    background: #ec4899;
+    color: #ec4899;
+    top: 45%;
+    right: 5%;
+    animation-delay: 2.6s;
+}
+
+.bg-shape.s7 {
+    width: 35px;
+    height: 35px;
+    background: #22d3ee;
+    color: #22d3ee;
+    top: 55%;
+    left: 88%;
+    animation-delay: 0.4s;
+}
+
+@keyframes floaty {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-22px) rotate(15deg);
+    }
+}
