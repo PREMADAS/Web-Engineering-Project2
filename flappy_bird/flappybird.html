@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flappy Bird</title>
+
+    <link rel="stylesheet" href="flappybird.css">
+    <script src="flappybird.js" defer></script>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div id="game-container">
+        <!-- Game Canvas -->
+        <canvas id="board"></canvas>
+
+        <!-- START MENU -->
+        <div id="start-screen" class="overlay">
+            <div class="menu-box">
+                <h1 class="game-title">
+                    FLAPPY BIRD
+                </h1>
+
+                <p class="subtitle">
+                    Press SPACE or ↑ to Fly
+                </p>
+
+                <button id="start-btn" class="menu-btn">
+                    START GAME
+                </button>
+
+                <button id="resume-btn" class="menu-btn hidden">
+                    RESUME
+                </button>
+
+                <button id="sound-toggle" class="menu-btn">
+                    Sound: ON
+                </button>
+
+                <button id="music-toggle" class="menu-btn">
+                    Music: ON
+                </button>
+
+                <div class="controls">
+
+                    <h3>Controls</h3>
+
+                    <p>SPACE</p>
+                    <p>↑ Arrow Key</p>
+                    <p>X Key</p>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- GAME OVER -->
+        <div id="gameover-screen" class="overlay hidden">
+            <div class="menu-box">
+
+                <h1 class="game-over-title">
+                    GAME OVER
+                </h1>
+
+                <div class="score-panel">
+
+                    <div class="score-row">
+                        <span>Score</span>
+                        <span id="final-score">0</span>
+                    </div>
+
+                    <div class="score-row">
+                        <span>Best</span>
+                        <span id="best-score">0</span>
+                    </div>
+
+                </div>
+
+                <button id="restart-btn" class="menu-btn">
+                    PLAY AGAIN
+                </button>     
+
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
