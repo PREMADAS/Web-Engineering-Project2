@@ -19,10 +19,10 @@ musicBtn.addEventListener("click", () => {
 
     if (musicOn) {
         bgMusic.play();
-        musicBtn.innerText = "🎵 Music : ON";
+        musicBtn.innerText = "Music : ON";
     } else {
         bgMusic.pause();
-        musicBtn.innerText = "🎵 Music : OFF";
+        musicBtn.innerText = "Music : OFF";
     }
 
 });
